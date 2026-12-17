@@ -192,7 +192,7 @@
   - Integrate `release-please` to parse Conventional Commits and maintain `CHANGELOG.md`.
   - Automatically manage SemVer release pull requests on `main`.
   - Trigger GoReleaser upon Release PR merge to attach cross-platform binaries to GitHub Releases.
-- [ ] **In-App Version Update Checker (`internal/version`)** ([#20](https://github.com/simple-relay/simple-relay/issues/20))
+- [x] **In-App Version Update Checker (`internal/version`)** ([#20]
   - Background non-blocking version checker querying upstream GitHub Releases (`simple-relay/simple-relay`) created by Release Please.
   - Dual discovery strategy: GitHub REST API with seamless fallback to rate-limit-free HTTP HEAD redirect trick.
   - Robust SemVer comparison using standard `golang.org/x/mod/semver`.
