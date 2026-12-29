@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.1](https://github.com/simple-relay/simple-relay/compare/v0.13.0...v0.13.1) (2026-12-17)
+
+
+### Documentation
+
+* **plans:** add in-app version update checker implementation plan ([#78](https://github.com/simple-relay/simple-relay/issues/78)) ([3615a42](https://github.com/simple-relay/simple-relay/commit/3615a425837e1ec6d2649630d5ddcd2e358bcbac))
+
 ## [0.13.0](https://github.com/simple-relay/simple-relay/compare/v0.12.0...v0.13.0) (2026-11-02)
 
 
